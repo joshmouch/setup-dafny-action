@@ -1,0 +1,32 @@
+{
+  "clone": "/var/folders/yy/mhp4d7z11y7gt9t08r3_q_vw0000gx/T/atlas-cleanup-scratch-EQm0wd",
+  "remote": "origin",
+  "defaultBranch": "main",
+  "defaultTip": "48b689281be0f4367c65683fa2aa35a7e93a1b4f",
+  "covered": [
+    {
+      "ref": "refs/heads/fix-build-dafny-from-source",
+      "sha": "ffa6343968e4c63c36a41d44fb6515117ce53ae0",
+      "kind": "branch",
+      "reason": "14 commit(s) over main are all held by main by content"
+    },
+    {
+      "ref": "refs/heads/install-reportgenerator",
+      "sha": "57b0de2856814648777cc8c1c3d84c1c81961e0e",
+      "kind": "branch",
+      "reason": "11 commit(s) over main are all held by main by content"
+    },
+    {
+      "ref": "refs/heads/update-dist",
+      "sha": "c913e828257898fe3a5408b6373fb5dc6168e1c0",
+      "kind": "branch",
+      "reason": "its tip c913e8282578 is in fix-build-dafny-from-source's history, which holds every commit of it"
+    }
+  ],
+  "kept": [],
+  "patterns": [
+    "refs/heads/*"
+  ],
+  "apply": true,
+  "at": "2026-12-02T09:17:51.152Z"
+}
